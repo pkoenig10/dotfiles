@@ -1,0 +1,32 @@
+#?
+font-size = 12
+#?
+font-thicken = true
+
+theme = Atom One Dark
+#?
+# foreground = #FFFFFF
+selection-foreground = cell-foreground
+#?
+# selection-background = #3F4552
+
+# cursor-color
+# cursor-opacity
+# cursor-text
+
+# other cell-* option values?
+
+mouse-hide-while-typing = true
+
+window-padding-x = 5
+
+window-new-tab-position = current
+# window-close-tab-focus = left
+
+macos-icon = custom-style
+macos-icon-frame = plastic
+macos-icon-ghost-color = #FFFFFF
+macos-icon-screen-color = #000000
+
+# window-theme
+# macos-titlebar-style

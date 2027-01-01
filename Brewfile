@@ -25,6 +25,7 @@ brew "wasm-tools"
 
 cask "android-platform-tools"
 cask "bluesnooze"
+cask "ghostty"
 cask "gimp"
 cask "google-chrome"
 cask "grandperspective"
